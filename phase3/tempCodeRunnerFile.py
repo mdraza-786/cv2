@@ -1,0 +1,1 @@
+img = np.ones((400, 600, 3), dtype="uint8")

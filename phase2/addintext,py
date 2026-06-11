@@ -1,0 +1,13 @@
+import cv2
+ 
+image=cv2.imread("phase2/raza.png")
+
+if image is None:
+    print("Could: not loaded image")
+    
+else:
+    print("image Loaded")
+    cv2.putText(image,"Hello Raza",(300,600),cv2.FONT_HERSHEY_SIMPLEX,1.2,(250,0,0),2)
+    cv2.imshow("circlein image",image)
+    cv2.waitKey(0)
+    cv2.destroyAllWindows()
